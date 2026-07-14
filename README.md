@@ -120,9 +120,7 @@ column is used internally to track rows and is created if missing.
 
 ## Citation
 
-If you use ModRare in your research, please cite the package and the underlying
-methodology (Delignette-Muller and Dutang, 2015,
-[doi:10.18637/jss.v064.i04](https://doi.org/10.18637/jss.v064.i04)).
+A citation will be added here once the accompanying manuscript is published.
 
 ## License
 
