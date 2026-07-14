@@ -1,0 +1,23 @@
+Package: ModRare
+Title: Enrichment Protocol for Rare Modifications
+Version: 0.1.0
+Authors@R: 
+    person("Jincheng", "Yu", , "jinchengyu@arizona.edu", role = c("aut", "cre"))
+Description: A robust statistical pipeline designed to classify probabilistic data 
+    and identify rare modifications (such as RNA or DNA modifications). It applies 
+    dynamic, beta-distribution-based enrichment cutoffs, handles noisy probability 
+    matrices, and features bimodal thresholding alongside diagnostic visualization tools.
+    For the underlying distribution fitting methodology, see Delignette-Muller and Dutang 
+    (2015) <doi:10.18637/jss.v064.i04>.
+License: MIT + file LICENSE
+URL: https://github.com/ZaneJcYu/ModRare
+BugReports: https://github.com/ZaneJcYu/ModRare/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    fitdistrplus,
+    stats,
+    grDevices,
+    graphics,
+    data.table
