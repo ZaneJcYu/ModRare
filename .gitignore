@@ -1,4 +1,5 @@
 # RStudio
+*.Rproj
 .Rproj.user/
 .Rhistory
 .RData
@@ -11,3 +12,6 @@
 *.tar.gz
 *.Rcheck/
 /docs/
+
+# CRAN submission notes (kept local, not needed on GitHub)
+cran-comments.md
