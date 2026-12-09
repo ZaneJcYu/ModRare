@@ -9,6 +9,7 @@ Description: A robust statistical pipeline designed to classify probabilistic da
     matrices, and features bimodal thresholding alongside diagnostic visualization tools.
     For the underlying distribution fitting methodology, see Delignette-Muller and Dutang 
     (2015) <doi:10.18637/jss.v064.i04>.
+    The method is described in Yu et al. (2026) <doi:10.1186/s12864-026-13518-9>.
 License: MIT + file LICENSE
 URL: https://github.com/ZaneJcYu/ModRare
 BugReports: https://github.com/ZaneJcYu/ModRare/issues
