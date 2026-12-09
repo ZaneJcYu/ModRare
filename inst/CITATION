@@ -1,0 +1,23 @@
+bibentry(
+  bibtype  = "Article",
+  key      = "yu2026modrare",
+  title    = "Prioritizing rare Dorado modified basecalling with ModRare",
+  author   = c(
+    person("Jincheng", "Yu"),
+    person("Ziyuan", "Wang"),
+    person("Qini", "Xia"),
+    person("Ziyang", "Liu"),
+    person("Qingyuan", "Fan"),
+    person("Xiaoxiao", "Sun"),
+    person("Hongxu", "Ding")
+  ),
+  journal  = "BMC Genomics",
+  year     = "2026",
+  doi      = "10.1186/s12864-026-13518-9",
+  url      = "https://doi.org/10.1186/s12864-026-13518-9",
+  textVersion = paste(
+    "Yu J, Wang Z, Xia Q, Liu Z, Fan Q, Sun X, Ding H (2026).",
+    "Prioritizing rare Dorado modified basecalling with ModRare.",
+    "BMC Genomics. doi:10.1186/s12864-026-13518-9"
+  )
+)
